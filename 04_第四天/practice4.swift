@@ -1,11 +1,11 @@
 // 第 4 天练习:订单历史(注文履歴 / order history)
 //
 // 运行(Windows / PowerShell):
-//   cd C:\project\ios\第四天
+//   cd C:\project\ios\04_第四天
 //   swiftc practice4.swift -o practice4.exe; .\practice4.exe
 //   或者用简写(效果一样,先编译、编译成功才运行):swr practice4
 // 运行(Mac):
-//   cd ~/Projects/ios/第四天 && swift practice4.swift
+//   cd ~/Projects/ios/04_第四天 && swift practice4.swift
 //
 // 说明在 第四天.md「9. 今日练习」。TODO 从上往下按编号做,每做完一个运行一次。
 // 这次是练习:1、2 区只有提示,没有注释掉的答案,要自己写。

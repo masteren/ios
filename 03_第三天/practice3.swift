@@ -1,12 +1,12 @@
 // 第 3 天练习:购物车(カート / cart)
 //
 // 运行(Windows / PowerShell):
-//   cd C:\project\ios\第三天
+//   cd C:\project\ios\03_第三天
 //   swiftc practice3.swift -o practice3.exe; .\practice3.exe
 //   或者用简写(效果一样,先编译、编译成功才运行):swr practice3
 //   ⚠️ Windows 上不能用 swift practice3.swift(脚本模式会报 JIT session error,不是代码的问题)
 // 运行(Mac):
-//   cd ~/Projects/ios/第三天 && swift practice3.swift
+//   cd ~/Projects/ios/03_第三天 && swift practice3.swift
 //
 // 说明在 第三天.md「9. 今日练习」。TODO 从上往下按编号做,每做完一个运行一次。
 // 这次是练习:1、2 区只有提示,没有注释掉的答案,要自己写。

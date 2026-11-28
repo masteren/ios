@@ -1,11 +1,11 @@
 // 第 7 天(周日)复习:12 道小题,覆盖第 1〜6 天
 //
 // 运行(Windows / PowerShell):
-//   cd C:\project\ios\第七天
+//   cd C:\project\ios\07_第七天
 //   swiftc review7.swift -o review7.exe; .\review7.exe
 //   或者用简写(效果一样,先编译、编译成功才运行):swr review7
 // 运行(Mac):
-//   cd ~/Projects/ios/第七天 && swift review7.swift
+//   cd ~/Projects/ios/07_第七天 && swift review7.swift
 //
 // 说明在 第七天.md「4. 复习练习」。
 //

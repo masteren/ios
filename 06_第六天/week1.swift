@@ -1,11 +1,11 @@
 // 第 6 天(周六)小作品:命令行版「直播事件解析器」
 //
 // 运行(Windows / PowerShell):
-//   cd C:\project\ios\第六天
+//   cd C:\project\ios\06_第六天
 //   swiftc week1.swift -o week1.exe; .\week1.exe
 //   或者用简写(效果一样,先编译、编译成功才运行):swr week1
 // 运行(Mac):
-//   cd ~/Projects/ios/第六天 && swift week1.swift
+//   cd ~/Projects/ios/06_第六天 && swift week1.swift
 //
 // 说明在 第六天.md。今天和前几天不一样:
 //   - 几乎没有注释掉的答案,大部分代码要你自己写。测试数据已经准备好了(注释掉的部分)

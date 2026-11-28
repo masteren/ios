@@ -1,11 +1,11 @@
 // 第 5 天:enum——「只能是这几种之一」写进类型里
 //
 // 运行(Windows / PowerShell):
-//   cd C:\project\ios\第五天
+//   cd C:\project\ios\05_第五天
 //   swiftc day5.swift -o day5.exe; .\day5.exe
 //   或者用简写(效果一样,先编译、编译成功才运行):swr day5
 // 运行(Mac):
-//   cd ~/Projects/ios/第五天 && swift day5.swift
+//   cd ~/Projects/ios/05_第五天 && swift day5.swift
 //
 // 说明在 第五天.md。TODO 从上往下按编号做,每做完一个运行一次。
 //

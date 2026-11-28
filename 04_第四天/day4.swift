@@ -1,11 +1,11 @@
 // 第 4 天:Codable 和 JSON——把服务器发来的 JSON 变成 struct
 //
 // 运行(Windows / PowerShell):
-//   cd C:\project\ios\第四天
+//   cd C:\project\ios\04_第四天
 //   swiftc day4.swift -o day4.exe; .\day4.exe
 //   或者用简写(效果一样,先编译、编译成功才运行):swr day4
 // 运行(Mac):
-//   cd ~/Projects/ios/第四天 && swift day4.swift
+//   cd ~/Projects/ios/04_第四天 && swift day4.swift
 //
 // ⚠️ Windows 上 `swift day4.swift` 会报「JIT session error: Symbols not found」。
 //    这不是你的代码错了,是 Windows 版 Swift 的脚本模式(JIT)有问题:

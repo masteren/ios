@@ -1,11 +1,11 @@
 // 第 5 天练习:订单状态 + 直播间通知
 //
 // 运行(Windows / PowerShell):
-//   cd C:\project\ios\第五天
+//   cd C:\project\ios\05_第五天
 //   swiftc practice5.swift -o practice5.exe; .\practice5.exe
 //   或者用简写(效果一样,先编译、编译成功才运行):swr practice5
 // 运行(Mac):
-//   cd ~/Projects/ios/第五天 && swift practice5.swift
+//   cd ~/Projects/ios/05_第五天 && swift practice5.swift
 //
 // 说明在 第五天.md「10. 今日练习」。TODO 从上往下按编号做,每做完一个运行一次。
 // 这次是练习:1、4 区只有提示,没有注释掉的答案,要自己写。
