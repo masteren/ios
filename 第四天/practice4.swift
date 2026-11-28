@@ -3,6 +3,7 @@
 // 运行(Windows / PowerShell):
 //   cd C:\project\ios\第四天
 //   swiftc practice4.swift -o practice4.exe; .\practice4.exe
+//   或者用简写(效果一样,先编译、编译成功才运行):swr practice4
 // 运行(Mac):
 //   cd ~/Projects/ios/第四天 && swift practice4.swift
 //

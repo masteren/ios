@@ -1,5 +1,6 @@
 // 第 3 天:struct 和值语义
 // 运行(Windows / PowerShell):cd C:\project\ios\第三天; swiftc day3.swift -o day3.exe; .\day3.exe
+//      或者用简写(效果一样,先编译、编译成功才运行):swr day3
 //      ⚠️ Windows 上不能用 swift day3.swift:脚本模式(JIT)用到数组就报「JIT session error」,
 //         不是代码的问题。一律用 swiftc 先编译再运行。
 // 运行(Mac):cd ~/Projects/ios/第三天 && swift day3.swift

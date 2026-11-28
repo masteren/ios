@@ -3,6 +3,7 @@
 // 运行(Windows / PowerShell):
 //   cd C:\project\ios\第三天
 //   swiftc practice3.swift -o practice3.exe; .\practice3.exe
+//   或者用简写(效果一样,先编译、编译成功才运行):swr practice3
 //   ⚠️ Windows 上不能用 swift practice3.swift(脚本模式会报 JIT session error,不是代码的问题)
 // 运行(Mac):
 //   cd ~/Projects/ios/第三天 && swift practice3.swift
@@ -175,7 +176,8 @@ struct Cart {
 //          ② 在新文件里:把 struct Cart 改成 class Cart
 //          ③ 在 class Cart 里加一个空的 init() { }(items 有默认值,所以 init 里什么都不用写)
 //          ④ 删掉 Cart 里所有的 mutating(class 的方法不需要,写了反而报错)
-//          ⑤ 编译运行:swiftc practice3_class.swift -o practice3_class.exe; .\practice3_class.exe
+//          ⑤ 编译运行:swr practice3_class
+//             (= swiftc practice3_class.swift -o practice3_class.exe; .\practice3_class.exe)
 // 【为什么】对比 (4-a) 的 saved.total:class 赋值是共享同一个对象,
 //          saved 和 cart 是同一个购物车的两张标签,往 cart 里加东西,saved 也会跟着变。
 //          这就是为什么项目里的数据(Product、CartItem)用 struct。
