@@ -7,3 +7,9 @@ DerivedData/
 *.xcuserstate
 .venv/
 .env
+
+# Windows 上 swiftc 编译生成的文件
+*.exe
+*.exp
+*.lib
+*.pdb
