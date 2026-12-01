@@ -133,17 +133,18 @@ print(bag.stock)
 // 【预期输出】5 0
 //          ← bag 还是 5,只有 copy 变成了 0
 // 【讲义】第三天.md 5
-// var copy = bag
-// copy.stock = 0
-// print(bag.stock, copy.stock)
+var copy = bag
+copy.stock = 0
+print(bag.stock, copy.stock)
 
 // TODO: (5-b) 反过来:改原来的 bag
 // 【做什么】自己写 2 行:把 bag.stock 改成 99,然后打印 bag.stock 和 copy.stock(写法照抄 5-a 的 print)。
 // 【为什么】(5-a) 证明了「改副本不影响原来的」,这一步证明反方向也一样:两个盒子完全独立。
 // 【预期输出】99 0
 // 【讲义】第三天.md 5 的那张图
-
-
+bag.stock = 99
+print(bag.stock, copy.stock)
+print("-------------------------")
 // ------------------------
 // 6. 数组里的 struct
 // ------------------------
@@ -151,10 +152,10 @@ print(bag.stock)
 // 【做什么】取消下面的注释。这一步没有输出。
 // 【为什么】接下来 (6-b)〜(6-e) 都要用这个数组。注意它是 var——数组里的元素要能改,数组本身必须是 var。
 // 【讲义】第三天.md 6
-// var products = [
-//     Product(id: 1, name: "T恤", price: 3000, stock: 5),
-//     Product(id: 2, name: "帽子", price: 1500, stock: 3),
-// ]
+var products = [
+    Product(id: 1, name: "T恤", price: 3000, stock: 5),
+    Product(id: 2, name: "帽子", price: 1500, stock: 3),
+]
 
 // TODO: (6-b) 用 for-in 修改 → 确认报错 → 注释回去
 // 【做什么】取消下面 1 行,运行,读报错,然后注释回去。
@@ -180,8 +181,8 @@ print(bag.stock)
 //          不经过副本。这是改数组里 struct 的标准写法。
 // 【预期输出】0 0
 // 【讲义】第三天.md 6
-// for i in products.indices { products[i].stock = 0 }
-// print(products[0].stock, products[1].stock)
+for i in products.indices { products[i].stock = 0 }
+print(products[0].stock, products[1].stock)
 
 // TODO: (6-e) 自己写:更新服务器发来的库存(照项目 AppState.swift 的写法)
 // 【做什么】自己写:
@@ -197,8 +198,14 @@ print(bag.stock)
 // 【提示】字典的 key 是 String,id 是 Int:stocks[String(products[i].id)] 得到的是 Int?(第 2 天),
 //        所以要 if let s = stocks[...] { products[i].stock = s }
 // 【讲义】第三天.md 6「项目里的真实代码」
-
-
+let stocks = ["1": 4]
+for i in products.indices {
+    if let s = stocks[String(products[i].id)] {products[i].stock = s}
+}
+for p in products {
+    print("\(p.name): \(p.stock)")
+}
+print("----------------------")
 // ------------------------
 // 7. 函数参数
 // ------------------------
@@ -220,13 +227,13 @@ print(bag.stock)
 // 【预期输出】99 0
 //          ← bag 还是 (5-b) 改成的 99;cleared 是清零后的新值
 // 【讲义】第三天.md 7
-// func clearStock(_ p: Product) -> Product {
-//     var copy = p
-//     copy.stock = 0
-//     return copy
-// }
-// let cleared = clearStock(bag)
-// print(bag.stock, cleared.stock)
+func clearStock(_ p: Product) -> Product {
+    var copy = p
+    copy.stock = 0
+    return copy
+}
+let cleared = clearStock(bag)
+print(bag.stock, cleared.stock)
 
 // TODO: (7-c) 自己写:函数 discounted()
 // 【做什么】自己写 func discounted(_ p: Product) -> Product,返回一个打八折(price * 8 / 10)的新 Product。
@@ -239,8 +246,12 @@ print(bag.stock)
 // 【预期报错】(如果你先试了 copy.price 的写法)
 //          error: cannot assign to property: 'price' is a 'let' constant
 // 【讲义】第三天.md 3、7
-
-
+func discounted(_ p: Product) -> Product {
+    Product(id: p.id, name: p.name, price: p.price * 8 / 10, stock: p.stock)
+}
+let sale = discounted(bag)
+print(bag.price, sale.price)
+print("------------")
 // ------------------------
 // 8. class
 // ------------------------
@@ -251,15 +262,15 @@ print(bag.stock)
 //          ② 要自己写 init。self.name = name 的意思是「把参数 name 存进我自己的属性 name」
 //             (≈ Python 的 def __init__(self, name): self.name = name)
 // 【讲义】第三天.md 8
-// class ProductRef {
-//     let name: String
-//     var stock: Int
-//
-//     init(name: String, stock: Int) {
-//         self.name = name
-//         self.stock = stock
-//     }
-// }
+class ProductRef {
+    let name: String
+    var stock: Int
+
+    init(name: String, stock: Int) {
+        self.name = name
+        self.stock = stock
+    }
+}
 
 // TODO: (8-b) 赋值 = 共享
 // 【做什么】先在纸上预测输出,再取消下面的注释,运行。
@@ -269,10 +280,10 @@ print(bag.stock)
 //          另外注意:r2 是 let,却能改 r2.stock——class 的 let 只锁住「指向哪个对象」,不锁对象的内容。
 // 【预期输出】0 true
 // 【讲义】第三天.md 8
-// let r1 = ProductRef(name: "T恤", stock: 5)
-// let r2 = r1
-// r2.stock = 0
-// print(r1.stock, r1 === r2)
+let r1 = ProductRef(name: "T恤", stock: 5)
+let r2 = r1
+r2.stock = 0
+print(r1.stock, r1 === r2)
 
 // TODO: (8-c) 删掉 init → 确认报错 → 恢复
 // 【做什么】把 (8-a) 里 init 那 4 行(init 开头到它的 })注释掉,运行,读报错,然后恢复。
